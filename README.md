@@ -26,10 +26,10 @@ How late a sleep ends depends on when it starts. With a 1 ms tick, a deadline at
 ```sh
 git clone https://github.com/tokio-rs/tokio tokio-master
 git -C tokio-master checkout c0187b1b035d88c25f42d1fc3e60011791ad8196   # master with tokio#8679
-git clone [[TOKIO_FORK_URL]] tokio-pr
-git -C tokio-pr checkout [[TOKIO_PR_COMMIT]]                             # Builder::timer_resolution
-git clone [[MIO_FORK_URL]] mio-pr
-git -C mio-pr checkout [[MIO_PR_COMMIT]]                                 # epoll_pwait2
+git clone https://github.com/todd-skelton/tokio.git tokio-pr
+git -C tokio-pr checkout 0f9f6fb8834d947b878fcb165cf2cc5bca4db79e                             # Builder::timer_resolution
+git clone https://github.com/todd-skelton/mio.git mio-pr
+git -C mio-pr checkout 9d07f758f51a48615ca3d5ac113d7e467797d22c                                 # epoll_pwait2
 git clone https://github.com/tokio-rs/tokio tokio-pad
 git -C tokio-pad checkout c0187b1b035d88c25f42d1fc3e60011791ad8196
 git -C tokio-pad apply "$PWD/patches/pad.diff"
