@@ -1,0 +1,35 @@
+Gnuplot not found, using plotters backend
+Benchmarking single_thread_timeout
+Benchmarking single_thread_timeout: Warming up for 1.0000 s
+Benchmarking single_thread_timeout: Collecting 100 samples in estimated 3.0001 s (66M iterations)
+Benchmarking single_thread_timeout: Analyzing
+single_thread_timeout   time:   [45.141 ns 45.149 ns 45.157 ns]
+Found 7 outliers among 100 measurements (7.00%)
+  1 (1.00%) low mild
+  2 (2.00%) high mild
+  4 (4.00%) high severe
+
+Benchmarking multi_thread_timeout-8
+Benchmarking multi_thread_timeout-8: Warming up for 1.0000 s
+Benchmarking multi_thread_timeout-8: Collecting 100 samples in estimated 3.0003 s (51M iterations)
+Benchmarking multi_thread_timeout-8: Analyzing
+multi_thread_timeout-8  time:   [59.750 ns 60.010 ns 60.267 ns]
+Found 4 outliers among 100 measurements (4.00%)
+  1 (1.00%) high mild
+  3 (3.00%) high severe
+
+Benchmarking single_thread_sleep
+Benchmarking single_thread_sleep: Warming up for 1.0000 s
+Benchmarking single_thread_sleep: Collecting 100 samples in estimated 3.0002 s (75M iterations)
+Benchmarking single_thread_sleep: Analyzing
+single_thread_sleep     time:   [40.180 ns 40.184 ns 40.188 ns]
+Found 4 outliers among 100 measurements (4.00%)
+  3 (3.00%) high mild
+  1 (1.00%) high severe
+
+Benchmarking multi_thread_sleep-8
+Benchmarking multi_thread_sleep-8: Warming up for 1.0000 s
+Benchmarking multi_thread_sleep-8: Collecting 100 samples in estimated 3.0000 s (57M iterations)
+Benchmarking multi_thread_sleep-8: Analyzing
+multi_thread_sleep-8    time:   [51.135 ns 51.997 ns 52.942 ns]
+

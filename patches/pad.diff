@@ -1,0 +1,22 @@
+diff --git a/tokio/src/runtime/time/source.rs b/tokio/src/runtime/time/source.rs
+index edcce512..c37990d3 100644
+--- a/tokio/src/runtime/time/source.rs
++++ b/tokio/src/runtime/time/source.rs
+@@ -5,12 +5,17 @@ use crate::time::{Clock, Duration, Instant};
+ #[derive(Debug)]
+ pub(crate) struct TimeSource {
+     start_time: Instant,
++    /// Unused: a control that makes the time driver's handle 8 bytes larger
++    /// and changes nothing else.
++    #[allow(dead_code)]
++    pad: u64,
+ }
+ 
+ impl TimeSource {
+     pub(crate) fn new(clock: &Clock) -> Self {
+         Self {
+             start_time: clock.now(),
++            pad: 0,
+         }
+     }
+ 

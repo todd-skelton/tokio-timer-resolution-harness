@@ -1,0 +1,27 @@
+Gnuplot not found, using plotters backend
+Benchmarking spawn_many_local
+Benchmarking spawn_many_local: Warming up for 1.0000 s
+Benchmarking spawn_many_local: Collecting 100 samples in estimated 3.1109 s (20k iterations)
+Benchmarking spawn_many_local: Analyzing
+spawn_many_local        time:   [153.77 µs 153.82 µs 153.88 µs]
+Found 9 outliers among 100 measurements (9.00%)
+  4 (4.00%) high mild
+  5 (5.00%) high severe
+Benchmarking spawn_many_remote_idle
+Benchmarking spawn_many_remote_idle: Warming up for 1.0000 s
+
+Benchmarking spawn_many_remote_idle: Collecting 100 samples in estimated 3.7633 s (20k iterations)
+Benchmarking spawn_many_remote_idle: Analyzing
+spawn_many_remote_idle  time:   [186.46 µs 186.49 µs 186.53 µs]
+Found 8 outliers among 100 measurements (8.00%)
+  4 (4.00%) high mild
+  4 (4.00%) high severe
+Benchmarking spawn_many_remote_busy
+Benchmarking spawn_many_remote_busy: Warming up for 1.0000 s
+
+Benchmarking spawn_many_remote_busy: Collecting 100 samples in estimated 3.1983 s (800 iterations)
+Benchmarking spawn_many_remote_busy: Analyzing
+spawn_many_remote_busy  time:   [3.9883 ms 3.9915 ms 3.9950 ms]
+Found 14 outliers among 100 measurements (14.00%)
+  14 (14.00%) high mild
+

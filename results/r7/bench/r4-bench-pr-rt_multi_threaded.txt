@@ -1,0 +1,61 @@
+Gnuplot not found, using plotters backend
+Benchmarking spawn_many_local
+Benchmarking spawn_many_local: Warming up for 1.0000 s
+Benchmarking spawn_many_local: Collecting 100 samples in estimated 4.3477 s (300 iterations)
+Benchmarking spawn_many_local: Analyzing
+spawn_many_local        time:   [12.804 ms 13.324 ms 13.824 ms]
+Found 43 outliers among 100 measurements (43.00%)
+  23 (23.00%) low severe
+  2 (2.00%) high mild
+  18 (18.00%) high severe
+
+Benchmarking spawn_many_remote_idle
+Benchmarking spawn_many_remote_idle: Warming up for 1.0000 s
+Benchmarking spawn_many_remote_idle: Collecting 100 samples in estimated 3.3812 s (500 iterations)
+Benchmarking spawn_many_remote_idle: Analyzing
+spawn_many_remote_idle  time:   [7.2279 ms 7.2485 ms 7.2679 ms]
+Found 15 outliers among 100 measurements (15.00%)
+  1 (1.00%) low severe
+  11 (11.00%) low mild
+  3 (3.00%) high mild
+
+Benchmarking spawn_many_remote_busy1
+Benchmarking spawn_many_remote_busy1: Warming up for 1.0000 s
+Benchmarking spawn_many_remote_busy1: Collecting 100 samples in estimated 3.6195 s (500 iterations)
+Benchmarking spawn_many_remote_busy1: Analyzing
+spawn_many_remote_busy1 time:   [7.2636 ms 7.2713 ms 7.2789 ms]
+Found 4 outliers among 100 measurements (4.00%)
+  2 (2.00%) low mild
+  2 (2.00%) high mild
+
+Benchmarking spawn_many_remote_busy2
+Benchmarking spawn_many_remote_busy2: Warming up for 1.0000 s
+
+Warning: Unable to complete 100 samples in 3.0s. You may wish to increase target time to 3.3s, or reduce sample count to 80.
+Benchmarking spawn_many_remote_busy2: Collecting 100 samples in estimated 3.3406 s (100 iterations)
+Benchmarking spawn_many_remote_busy2: Analyzing
+spawn_many_remote_busy2 time:   [33.609 ms 33.656 ms 33.702 ms]
+
+Benchmarking ping_pong
+Benchmarking ping_pong: Warming up for 1.0000 s
+Benchmarking ping_pong: Collecting 100 samples in estimated 3.0585 s (1600 iterations)
+Benchmarking ping_pong: Analyzing
+ping_pong               time:   [1.7511 ms 1.7687 ms 1.7869 ms]
+Found 24 outliers among 100 measurements (24.00%)
+  2 (2.00%) high mild
+  22 (22.00%) high severe
+
+Benchmarking yield_many
+Benchmarking yield_many: Warming up for 1.0000 s
+Benchmarking yield_many: Collecting 100 samples in estimated 3.1612 s (400 iterations)
+Benchmarking yield_many: Analyzing
+yield_many              time:   [8.3700 ms 8.5144 ms 8.6536 ms]
+Found 3 outliers among 100 measurements (3.00%)
+  3 (3.00%) low mild
+Benchmarking chained_spawn
+Benchmarking chained_spawn: Warming up for 1.0000 s
+
+Benchmarking chained_spawn: Collecting 100 samples in estimated 4.0632 s (15k iterations)
+Benchmarking chained_spawn: Analyzing
+chained_spawn           time:   [265.76 µs 267.22 µs 268.62 µs]
+

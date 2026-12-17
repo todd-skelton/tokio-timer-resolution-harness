@@ -1,0 +1,5 @@
+# The arms of this run (rows as run.sh read them).
+pc-pru pru PLAIN_RT=pc L-64,L-1024,L-4096
+pc-pru10ms pru PLAIN_RT=pc,PLAIN_RES_US=10000 L-64,L-1024,L-4096
+mt-pru pru PLAIN_RT=mt L-64,L-1024,L-4096
+mt-pru10ms pru PLAIN_RT=mt,PLAIN_RES_US=10000 L-64,L-1024,L-4096

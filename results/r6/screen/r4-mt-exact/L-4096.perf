@@ -1,0 +1,6 @@
+# started on Wed Dec 16 23:28:15 2026
+
+3486934,,raw_syscalls:sys_enter,96109950168,100.00,,
+17064,,syscalls:sys_enter_epoll_wait,96109846100,100.00,,
+0,,syscalls:sys_enter_epoll_pwait,96109843848,100.00,,
+4553,,syscalls:sys_enter_epoll_pwait2,96109845703,100.00,,

@@ -1,0 +1,21 @@
+[package]
+name = "plain-tokio"
+version = "0.1.0"
+edition = "2024"
+publish = false
+license = "MIT"
+
+[workspace]
+
+[features]
+# Builder::timer_resolution: only in the patched Tokio, and unstable (build with --cfg tokio_unstable).
+res = []
+# Builder::enable_alt_timer: unstable (build with --cfg tokio_unstable).
+alt = []
+
+[dependencies]
+tokio = { version = "1.54", features = ["rt-multi-thread", "macros", "net", "time", "io-util"] }
+
+[profile.release]
+lto = "fat"
+codegen-units = 1

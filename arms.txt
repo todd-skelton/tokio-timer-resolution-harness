@@ -1,0 +1,25 @@
+# <arm> <image> <ENV=VAL,...|-> [windows, default L-64,L-1024,L-4096,L-16000]
+# pc-*: one current-thread runtime per CPU; mt-*: the default multi-thread runtime.
+pc-stock stock PLAIN_RT=pc
+pc-mio mio PLAIN_RT=pc
+pc-master master PLAIN_RT=pc
+pc-exact exact PLAIN_RT=pc
+pc-pr pr PLAIN_RT=pc
+pc-pru pru PLAIN_RT=pc
+pc-pru100 pru PLAIN_RT=pc,PLAIN_RES_US=100
+pc-nomio100 pru-nomio PLAIN_RT=pc,PLAIN_RES_US=100
+mt-stock stock PLAIN_RT=mt
+mt-mio mio PLAIN_RT=mt
+mt-master master PLAIN_RT=mt
+mt-exact exact PLAIN_RT=mt
+mt-pr pr PLAIN_RT=mt
+mt-pru pru PLAIN_RT=mt
+mt-pru100 pru PLAIN_RT=mt,PLAIN_RES_US=100
+mt-nomio100 pru-nomio PLAIN_RT=mt,PLAIN_RES_US=100
+mt-pad pad PLAIN_RT=mt
+# The alternative timer of Tokio 1.54.2, same binary (built with --cfg tokio_unstable) with and without it.
+mt-stock-u stock-alt PLAIN_RT=mt L-4096,L-16000
+mt-stock-alt stock-alt PLAIN_RT=mt,PLAIN_ALT=1 L-4096,L-16000
+# A coarse tick, 10 ms, against the default in the same binary (results/r7).
+pc-pru10ms pru PLAIN_RT=pc,PLAIN_RES_US=10000 L-64,L-1024,L-4096
+mt-pru10ms pru PLAIN_RT=mt,PLAIN_RES_US=10000 L-64,L-1024,L-4096

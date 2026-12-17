@@ -1,0 +1,133 @@
+perf: /usr/bin/perf
+idle r1 mt pru res=default: sleep(10ms) x300 lateness us: mean 998 p50 999 p99 1026 max 1035; loop took 3299.6 ms for 3000 ms asked (drift 299.6 ms) interval(10ms) x300 tick lateness us: mean 961 p50 960 p99 974 max 981 
+idle r1 mt pru res=100: sleep(10ms) x300 lateness us: mean 172 p50 194 p99 215 max 254; loop took 3052.0 ms for 3000 ms asked (drift 52.0 ms) interval(10ms) x300 tick lateness us: mean 169 p50 174 p99 197 max 202 
+idle r1 mt pru res=10000: sleep(10ms) x300 lateness us: mean 9994 p50 10000 p99 10025 max 10043; loop took 5998.6 ms for 3000 ms asked (drift 2998.6 ms) interval(10ms) x300 tick lateness us: mean 9941 p50 9945 p99 9969 max 9971 
+idle r1 pc pru res=default: sleep(10ms) x300 lateness us: mean 999 p50 1000 p99 1021 max 1052; loop took 3300.1 ms for 3000 ms asked (drift 300.1 ms) interval(10ms) x300 tick lateness us: mean 954 p50 957 p99 963 max 964 
+idle r1 pc pru res=100: sleep(10ms) x300 lateness us: mean 99 p50 99 p99 150 max 168; loop took 3030.0 ms for 3000 ms asked (drift 30.0 ms) interval(10ms) x300 tick lateness us: mean 71 p50 76 p99 79 max 95 
+idle r1 pc pru res=10000: sleep(10ms) x300 lateness us: mean 9999 p50 10000 p99 10031 max 10052; loop took 6000.1 ms for 3000 ms asked (drift 3000.1 ms) interval(10ms) x300 tick lateness us: mean 9934 p50 9935 p99 9960 max 9965 
+idle r2 mt pru res=default: sleep(10ms) x300 lateness us: mean 997 p50 999 p99 1025 max 1031; loop took 3299.5 ms for 3000 ms asked (drift 299.5 ms) interval(10ms) x300 tick lateness us: mean 975 p50 975 p99 991 max 1000 
+idle r2 mt pru res=100: sleep(10ms) x300 lateness us: mean 161 p50 185 p99 210 max 214; loop took 3048.6 ms for 3000 ms asked (drift 48.6 ms) interval(10ms) x300 tick lateness us: mean 156 p50 160 p99 174 max 176 
+idle r2 mt pru res=10000: sleep(10ms) x300 lateness us: mean 9994 p50 10000 p99 10028 max 10032; loop took 5998.6 ms for 3000 ms asked (drift 2998.6 ms) interval(10ms) x300 tick lateness us: mean 9935 p50 9935 p99 9953 max 9957 
+idle r2 pc pru res=default: sleep(10ms) x300 lateness us: mean 999 p50 1000 p99 1027 max 1048; loop took 3300.1 ms for 3000 ms asked (drift 300.1 ms) interval(10ms) x300 tick lateness us: mean 991 p50 994 p99 1005 max 1018 
+idle r2 pc pru res=100: sleep(10ms) x300 lateness us: mean 99 p50 99 p99 128 max 167; loop took 3030.1 ms for 3000 ms asked (drift 30.1 ms) interval(10ms) x300 tick lateness us: mean 167 p50 172 p99 175 max 177 
+idle r2 pc pru res=10000: sleep(10ms) x300 lateness us: mean 9999 p50 10000 p99 10016 max 10086; loop took 6000.1 ms for 3000 ms asked (drift 3000.1 ms) interval(10ms) x300 tick lateness us: mean 9901 p50 9905 p99 9918 max 9930 
+bench r1 bench-master done 2026-12-17T00:47:01+00:00
+bench r1 bench-pr done 2026-12-17T00:48:15+00:00
+bench r2 bench-pr done 2026-12-17T00:49:29+00:00
+bench r2 bench-master done 2026-12-17T00:50:42+00:00
+bench r3 bench-master done 2026-12-17T00:51:57+00:00
+bench r3 bench-pr done 2026-12-17T00:53:12+00:00
+bench r4 bench-pr done 2026-12-17T00:54:26+00:00
+bench r4 bench-master done 2026-12-17T00:55:39+00:00
+bench r5 bench-master done 2026-12-17T00:56:53+00:00
+bench r5 bench-pr done 2026-12-17T00:58:08+00:00
+bench r6 bench-pr done 2026-12-17T00:59:23+00:00
+bench r6 bench-master done 2026-12-17T01:00:37+00:00
+bench r7 bench-master done 2026-12-17T01:01:49+00:00
+bench r7 bench-pr done 2026-12-17T01:03:05+00:00
+bench r8 bench-pr done 2026-12-17T01:04:18+00:00
+bench r8 bench-master done 2026-12-17T01:05:33+00:00
+bench r9 bench-master done 2026-12-17T01:06:49+00:00
+bench r9 bench-pr done 2026-12-17T01:08:04+00:00
+bench r10 bench-pr done 2026-12-17T01:09:19+00:00
+bench r10 bench-master done 2026-12-17T01:10:33+00:00
+round 1 order: pc-pru pc-pru10ms mt-pru mt-pru10ms
+r1-pc-pru L-64:  Latency 11.00ms 10.90ms 11.00ms 11.00ms 11.00ms
+ Latency samples: 29103 / 29103 responses (100.0%) |  Throughput: 5.82K req/s | cpu 773693us | n 29644 mean_us 961 p50_us 965 p90_us 975 p99_us 985 p999_us 995 max_us 1060
+r1-pc-pru L-1024:  Latency 11.00ms 10.90ms 11.00ms 11.00ms 11.00ms
+ Latency samples: 464967 / 464967 responses (100.0%) |  Throughput: 92.97K req/s | cpu 5702776us | n 472391 mean_us 875 p50_us 885 p90_us 955 p99_us 975 p999_us 995 max_us 1500
+r1-pc-pru L-4096:  Latency 11.22ms 11.00ms 12.00ms 12.00ms 12.20ms
+ Latency samples: 1824982 / 1824982 responses (100.0%) |  Throughput: 364.93K req/s | cpu 21470759us | n 1841534 mean_us 883 p50_us 835 p90_us 1305 p99_us 1775 p999_us 1875 max_us 2460
+r1-pc-pru10ms L-64:  Latency 20.00ms 19.90ms 20.00ms 20.00ms 20.00ms
+ Latency samples: 16000 / 16000 responses (100.0%) |  Throughput: 3.20K req/s | cpu 400725us | n 16323 mean_us 9940 p50_us 9955 p90_us 9975 p99_us 9985 p999_us 9995 max_us 10020
+r1-pc-pru10ms L-1024:  Latency 20.00ms 19.90ms 20.00ms 20.00ms 20.00ms
+ Latency samples: 256000 / 256000 responses (100.0%) |  Throughput: 51.19K req/s | cpu 3142567us | n 260226 mean_us 9853 p50_us 9885 p90_us 9945 p99_us 9975 p999_us 9985 max_us 10040
+r1-pc-pru10ms L-4096:  Latency 20.00ms 19.90ms 20.00ms 20.00ms 20.20ms
+ Latency samples: 1025146 / 1025146 responses (100.0%) |  Throughput: 204.97K req/s | cpu 11374271us | n 1035600 mean_us 9443 p50_us 9475 p90_us 9835 p99_us 9925 p999_us 9955 max_us 10380
+r1-mt-pru L-64:  Latency 11.00ms 10.90ms 11.00ms 11.00ms 11.00ms
+ Latency samples: 29088 / 29088 responses (100.0%) |  Throughput: 5.82K req/s | cpu 701238us | n 29649 mean_us 958 p50_us 955 p90_us 985 p99_us 995 p999_us 1005 max_us 1110
+r1-mt-pru L-1024:  Latency 11.00ms 11.00ms 11.10ms 11.10ms 11.20ms
+ Latency samples: 465479 / 465479 responses (100.0%) |  Throughput: 93.08K req/s | cpu 8396330us | n 472103 mean_us 856 p50_us 855 p90_us 965 p99_us 1035 p999_us 1105 max_us 1240
+r1-mt-pru L-4096:  Latency 11.03ms 10.90ms 11.20ms 11.80ms 12.10ms
+ Latency samples: 1856711 / 1856711 responses (100.0%) |  Throughput: 371.27K req/s | cpu 44925799us | n 1870347 mean_us 791 p50_us 725 p90_us 1065 p99_us 1465 p999_us 1735 max_us 2190
+r1-mt-pru10ms L-64:  Latency 20.00ms 20.00ms 20.00ms 20.10ms 20.10ms
+ Latency samples: 16000 / 16000 responses (100.0%) |  Throughput: 3.20K req/s | cpu 314315us | n 16320 mean_us 9876 p50_us 9895 p90_us 9965 p99_us 10005 p999_us 10035 max_us 10060
+r1-mt-pru10ms L-1024:  Latency 20.00ms 19.90ms 20.20ms 20.60ms 20.70ms
+ Latency samples: 256000 / 256000 responses (100.0%) |  Throughput: 51.19K req/s | cpu 7054251us | n 260288 mean_us 9673 p50_us 9615 p90_us 10035 p99_us 10345 p999_us 10505 max_us 10830
+r1-mt-pru10ms L-4096:  Latency 20.00ms 19.90ms 20.40ms 21.20ms 21.70ms
+ Latency samples: 1024000 / 1024000 responses (100.0%) |  Throughput: 204.75K req/s | cpu 31525357us | n 1034789 mean_us 9036 p50_us 8955 p90_us 9545 p99_us 10485 p999_us 11055 max_us 11900
+round 2 order: mt-pru pc-pru10ms pc-pru mt-pru10ms
+r2-mt-pru L-64:  Latency 11.00ms 11.00ms 11.00ms 11.00ms 11.00ms
+ Latency samples: 29094 / 29094 responses (100.0%) |  Throughput: 5.82K req/s | cpu 624277us | n 29644 mean_us 962 p50_us 965 p90_us 985 p99_us 995 p999_us 1005 max_us 1090
+r2-mt-pru L-1024:  Latency 11.00ms 10.90ms 11.10ms 11.20ms 11.30ms
+ Latency samples: 465360 / 465360 responses (100.0%) |  Throughput: 93.05K req/s | cpu 8861255us | n 472717 mean_us 840 p50_us 845 p90_us 985 p99_us 1095 p999_us 1175 max_us 1380
+r2-mt-pru L-4096:  Latency 11.04ms 10.90ms 11.20ms 11.80ms 12.20ms
+ Latency samples: 1856089 / 1856089 responses (100.0%) |  Throughput: 371.15K req/s | cpu 45577998us | n 1869006 mean_us 792 p50_us 725 p90_us 1065 p99_us 1475 p999_us 1765 max_us 2320
+r2-pc-pru10ms L-64:  Latency 20.00ms 19.90ms 20.00ms 20.00ms 20.00ms
+ Latency samples: 16000 / 16000 responses (100.0%) |  Throughput: 3.20K req/s | cpu 431700us | n 16362 mean_us 9944 p50_us 9955 p90_us 9975 p99_us 9985 p999_us 10005 max_us 10050
+r2-pc-pru10ms L-1024:  Latency 20.00ms 19.90ms 20.00ms 20.00ms 20.00ms
+ Latency samples: 256195 / 256195 responses (100.0%) |  Throughput: 51.23K req/s | cpu 3150361us | n 260209 mean_us 9881 p50_us 9905 p90_us 9945 p99_us 9965 p999_us 9985 max_us 10060
+r2-pc-pru10ms L-4096:  Latency 20.00ms 19.90ms 20.00ms 20.00ms 20.20ms
+ Latency samples: 1024002 / 1024002 responses (100.0%) |  Throughput: 204.75K req/s | cpu 11521767us | n 1036290 mean_us 9378 p50_us 9385 p90_us 9775 p99_us 9945 p999_us 9975 max_us 11580
+r2-pc-pru L-64:  Latency 11.00ms 10.90ms 11.00ms 11.00ms 11.00ms
+ Latency samples: 29098 / 29098 responses (100.0%) |  Throughput: 5.82K req/s | cpu 748284us | n 29659 mean_us 961 p50_us 965 p90_us 975 p99_us 975 p999_us 995 max_us 1170
+r2-pc-pru L-1024:  Latency 11.00ms 10.90ms 11.00ms 11.00ms 11.10ms
+ Latency samples: 465732 / 465732 responses (100.0%) |  Throughput: 93.13K req/s | cpu 6118928us | n 472932 mean_us 919 p50_us 925 p90_us 965 p99_us 975 p999_us 995 max_us 1210
+r2-pc-pru L-4096:  Latency 11.18ms 11.00ms 11.90ms 12.00ms 12.10ms
+ Latency samples: 1831112 / 1831112 responses (100.0%) |  Throughput: 366.14K req/s | cpu 21352198us | n 1851259 mean_us 840 p50_us 805 p90_us 1185 p99_us 1755 p999_us 1855 max_us 2300
+r2-mt-pru10ms L-64:  Latency 20.00ms 20.00ms 20.00ms 20.10ms 20.10ms
+ Latency samples: 16021 / 16021 responses (100.0%) |  Throughput: 3.20K req/s | cpu 314657us | n 16363 mean_us 9902 p50_us 9925 p90_us 9975 p99_us 10005 p999_us 10025 max_us 10060
+r2-mt-pru10ms L-1024:  Latency 20.00ms 19.90ms 20.20ms 20.40ms 20.50ms
+ Latency samples: 256443 / 256443 responses (100.0%) |  Throughput: 51.27K req/s | cpu 6565356us | n 260512 mean_us 9708 p50_us 9665 p90_us 10055 p99_us 10225 p999_us 10345 max_us 10530
+r2-mt-pru10ms L-4096:  Latency 20.01ms 19.90ms 20.40ms 21.20ms 22.10ms
+ Latency samples: 1024890 / 1024890 responses (100.0%) |  Throughput: 204.93K req/s | cpu 33103764us | n 1034556 mean_us 8994 p50_us 8915 p90_us 9485 p99_us 10475 p999_us 11115 max_us 12180
+round 3 order: mt-pru mt-pru10ms pc-pru pc-pru10ms
+r3-mt-pru L-64:  Latency 11.00ms 11.00ms 11.00ms 11.00ms 11.00ms
+ Latency samples: 29095 / 29095 responses (100.0%) |  Throughput: 5.82K req/s | cpu 631733us | n 29687 mean_us 961 p50_us 965 p90_us 985 p99_us 995 p999_us 1015 max_us 1090
+r3-mt-pru L-1024:  Latency 11.00ms 11.00ms 11.10ms 11.10ms 11.20ms
+ Latency samples: 465596 / 465596 responses (100.0%) |  Throughput: 93.10K req/s | cpu 8302367us | n 472028 mean_us 855 p50_us 865 p90_us 965 p99_us 1045 p999_us 1115 max_us 1360
+r3-mt-pru L-4096:  Latency 11.04ms 10.90ms 11.20ms 11.80ms 12.10ms
+ Latency samples: 1855904 / 1855904 responses (100.0%) |  Throughput: 371.13K req/s | cpu 45410459us | n 1869515 mean_us 785 p50_us 725 p90_us 1055 p99_us 1475 p999_us 1735 max_us 2380
+r3-mt-pru10ms L-64:  Latency 20.00ms 20.00ms 20.00ms 20.00ms 20.10ms
+ Latency samples: 16000 / 16000 responses (100.0%) |  Throughput: 3.20K req/s | cpu 305130us | n 16358 mean_us 9904 p50_us 9925 p90_us 9965 p99_us 9995 p999_us 10015 max_us 10140
+r3-mt-pru10ms L-1024:  Latency 20.00ms 19.90ms 20.20ms 20.60ms 20.70ms
+ Latency samples: 256000 / 256000 responses (100.0%) |  Throughput: 51.19K req/s | cpu 6805722us | n 260320 mean_us 9672 p50_us 9625 p90_us 10035 p99_us 10315 p999_us 10485 max_us 10770
+r3-mt-pru10ms L-4096:  Latency 20.01ms 19.90ms 20.40ms 21.20ms 22.10ms
+ Latency samples: 1024000 / 1024000 responses (100.0%) |  Throughput: 204.75K req/s | cpu 31715355us | n 1032585 mean_us 9015 p50_us 8945 p90_us 9535 p99_us 10445 p999_us 11055 max_us 11890
+r3-pc-pru L-64:  Latency 11.00ms 10.90ms 11.00ms 11.00ms 11.00ms
+ Latency samples: 29097 / 29097 responses (100.0%) |  Throughput: 5.82K req/s | cpu 743938us | n 29653 mean_us 962 p50_us 965 p90_us 975 p99_us 975 p999_us 995 max_us 1070
+r3-pc-pru L-1024:  Latency 11.00ms 10.90ms 11.00ms 11.00ms 11.10ms
+ Latency samples: 465832 / 465832 responses (100.0%) |  Throughput: 93.14K req/s | cpu 5937915us | n 472200 mean_us 882 p50_us 885 p90_us 965 p99_us 975 p999_us 1015 max_us 1320
+r3-pc-pru L-4096:  Latency 11.12ms 11.00ms 11.90ms 12.00ms 12.10ms
+ Latency samples: 1842666 / 1842666 responses (100.0%) |  Throughput: 368.47K req/s | cpu 21572240us | n 1862762 mean_us 827 p50_us 815 p90_us 975 p99_us 1725 p999_us 1855 max_us 2860
+r3-pc-pru10ms L-64:  Latency 20.00ms 19.90ms 20.00ms 20.00ms 20.00ms
+ Latency samples: 16000 / 16000 responses (100.0%) |  Throughput: 3.20K req/s | cpu 375852us | n 16320 mean_us 9938 p50_us 9965 p90_us 9975 p99_us 9985 p999_us 9995 max_us 10030
+r3-pc-pru10ms L-1024:  Latency 20.00ms 19.90ms 20.00ms 20.00ms 20.20ms
+ Latency samples: 256137 / 256137 responses (100.0%) |  Throughput: 51.22K req/s | cpu 3164619us | n 260192 mean_us 9835 p50_us 9865 p90_us 9945 p99_us 9975 p999_us 10005 max_us 10480
+r3-pc-pru10ms L-4096:  Latency 20.00ms 19.90ms 20.00ms 20.10ms 21.30ms
+ Latency samples: 1024000 / 1024000 responses (100.0%) |  Throughput: 204.75K req/s | cpu 11599055us | n 1036611 mean_us 9371 p50_us 9385 p90_us 9755 p99_us 9945 p999_us 10435 max_us 11740
+round 4 order: pc-pru mt-pru10ms mt-pru pc-pru10ms
+r4-pc-pru L-64:  Latency 11.00ms 10.90ms 11.00ms 11.00ms 11.00ms
+ Latency samples: 29097 / 29097 responses (100.0%) |  Throughput: 5.82K req/s | cpu 754862us | n 29630 mean_us 961 p50_us 965 p90_us 975 p99_us 985 p999_us 995 max_us 1100
+r4-pc-pru L-1024:  Latency 11.00ms 10.90ms 11.00ms 11.00ms 11.00ms
+ Latency samples: 465798 / 465798 responses (100.0%) |  Throughput: 93.14K req/s | cpu 6210541us | n 472230 mean_us 917 p50_us 925 p90_us 965 p99_us 975 p999_us 995 max_us 1080
+r4-pc-pru L-4096:  Latency 11.06ms 11.00ms 11.00ms 12.00ms 12.00ms
+ Latency samples: 1850370 / 1850370 responses (100.0%) |  Throughput: 369.98K req/s | cpu 21553404us | n 1866684 mean_us 813 p50_us 815 p90_us 945 p99_us 1605 p999_us 1815 max_us 2300
+r4-mt-pru10ms L-64:  Latency 20.00ms 20.00ms 20.00ms 20.10ms 20.10ms
+ Latency samples: 16000 / 16000 responses (100.0%) |  Throughput: 3.20K req/s | cpu 328268us | n 16320 mean_us 9890 p50_us 9915 p90_us 9975 p99_us 10005 p999_us 10025 max_us 10060
+r4-mt-pru10ms L-1024:  Latency 20.00ms 19.90ms 20.20ms 20.50ms 20.70ms
+ Latency samples: 256000 / 256000 responses (100.0%) |  Throughput: 51.19K req/s | cpu 6519787us | n 260320 mean_us 9693 p50_us 9645 p90_us 10045 p99_us 10265 p999_us 10415 max_us 10630
+r4-mt-pru10ms L-4096:  Latency 20.01ms 19.90ms 20.40ms 21.20ms 21.90ms
+ Latency samples: 1024025 / 1024025 responses (100.0%) |  Throughput: 204.76K req/s | cpu 32228332us | n 1033835 mean_us 9013 p50_us 8945 p90_us 9535 p99_us 10485 p999_us 11055 max_us 12160
+r4-mt-pru L-64:  Latency 11.00ms 11.00ms 11.00ms 11.00ms 11.00ms
+ Latency samples: 29091 / 29091 responses (100.0%) |  Throughput: 5.82K req/s | cpu 609681us | n 29636 mean_us 962 p50_us 965 p90_us 985 p99_us 995 p999_us 1005 max_us 1050
+r4-mt-pru L-1024:  Latency 11.00ms 11.00ms 11.10ms 11.10ms 11.20ms
+ Latency samples: 465457 / 465457 responses (100.0%) |  Throughput: 93.07K req/s | cpu 8374687us | n 472785 mean_us 852 p50_us 855 p90_us 965 p99_us 1045 p999_us 1115 max_us 1600
+r4-mt-pru L-4096:  Latency 11.04ms 10.90ms 11.20ms 11.80ms 12.20ms
+ Latency samples: 1855870 / 1855870 responses (100.0%) |  Throughput: 371.14K req/s | cpu 46378431us | n 1871775 mean_us 787 p50_us 725 p90_us 1055 p99_us 1475 p999_us 1765 max_us 2950
+r4-pc-pru10ms L-64:  Latency 20.00ms 19.90ms 20.00ms 20.00ms 20.00ms
+ Latency samples: 16000 / 16000 responses (100.0%) |  Throughput: 3.20K req/s | cpu 405306us | n 16322 mean_us 9936 p50_us 9955 p90_us 9975 p99_us 9975 p999_us 9995 max_us 10060
+r4-pc-pru10ms L-1024:  Latency 20.00ms 19.90ms 20.00ms 20.00ms 20.00ms
+ Latency samples: 256000 / 256000 responses (100.0%) |  Throughput: 51.19K req/s | cpu 3148720us | n 260064 mean_us 9884 p50_us 9905 p90_us 9945 p99_us 9965 p999_us 9985 max_us 10060
+r4-pc-pru10ms L-4096:  Latency 20.00ms 19.90ms 20.00ms 20.00ms 20.10ms
+ Latency samples: 1024000 / 1024000 responses (100.0%) |  Throughput: 204.75K req/s | cpu 11098812us | n 1035776 mean_us 9295 p50_us 9315 p90_us 9715 p99_us 9825 p999_us 9875 max_us 10340

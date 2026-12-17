@@ -1,0 +1,1 @@
+stock: mio: master: exact: pr: pru:100 pru:250 pru-nomio:100 pru:10000

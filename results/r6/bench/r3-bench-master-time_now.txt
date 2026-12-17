@@ -1,0 +1,11 @@
+Gnuplot not found, using plotters backend
+Benchmarking time_now_current_thread
+Benchmarking time_now_current_thread: Warming up for 1.0000 s
+Benchmarking time_now_current_thread: Collecting 100 samples in estimated 3.0007 s (18M iterations)
+Benchmarking time_now_current_thread: Analyzing
+time_now_current_thread time:   [163.73 ns 163.78 ns 163.84 ns]
+Found 8 outliers among 100 measurements (8.00%)
+  1 (1.00%) low mild
+  2 (2.00%) high mild
+  5 (5.00%) high severe
+

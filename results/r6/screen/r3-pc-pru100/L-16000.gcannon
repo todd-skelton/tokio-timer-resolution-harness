@@ -1,0 +1,18 @@
+gcannon v0.13.2
+  Target:    localhost:8080/
+  Threads:   32
+  Conns:     16000 (500/thread)
+  Pipeline:  1
+  Req/conn:  unlimited (keep-alive)
+  Expected:  200
+  Duration:  5s
+
+
+  Thread Stats   Avg      p50      p90      p99    p99.9
+    Latency   10.32ms   10.20ms   10.30ms   11.00ms   14.10ms
+
+  7750050 requests in 5.00s, 7750050 responses
+  Throughput: 1.55M req/s
+  Bandwidth:  97.55MB/s
+  Status codes: 2xx=7750050, 3xx=0, 4xx=0, 5xx=0
+  Latency samples: 7750050 / 7750050 responses (100.0%)

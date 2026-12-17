@@ -1,0 +1,3 @@
+# <arm> <reference arm>
+pc-pru10ms pc-pru
+mt-pru10ms mt-pru
