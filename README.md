@@ -1,6 +1,6 @@
 # Tokio timer resolution: measurement harness
 
-This harness measures how late `tokio::time::sleep` ends and what a finer or coarser timer costs, on a plain Tokio HTTP/1.1 server with no framework. It produced the figures in [[TOKIO_ISSUE_URL]], [[MIO_ISSUE_URL]] and the alternative-timer comment in [tokio-rs/tokio#7745 Share your experience with the alternative timer](https://github.com/tokio-rs/tokio/issues/7745). The raw results of those runs are in `results/`, so the figures can be checked without a 64-CPU machine.
+This harness measures how late `tokio::time::sleep` ends and what a finer or coarser timer costs, on a plain Tokio HTTP/1.1 server with no framework. It produced the figures in [tokio-rs/tokio#8921 rt: unstable option to set the timer resolution](https://github.com/tokio-rs/tokio/issues/8921), [tokio-rs/mio#2076 Wait with `epoll_pwait2` when a `Poll::poll` timeout has a fraction of a millisecond](https://github.com/tokio-rs/mio/issues/2076) and the alternative-timer comment in [tokio-rs/tokio#7745 Share your experience with the alternative timer](https://github.com/tokio-rs/tokio/issues/7745). The raw results of those runs are in `results/`, so the figures can be checked without a 64-CPU machine.
 
 ## What it measures
 
